@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Test coverage
+coverage/
+
+# Environment (never commit real secrets — see .env.example)
+.env
+.env.local
+.env.*.local
+
+# mongodb-memory-server downloaded binaries / cache
+.cache/
+.mongodb-binaries/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db

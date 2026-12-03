@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+
+/* Tailwind v4 entry for the admin panel. The design system lives in utility
+   classes; only genuine base resets belong here. */
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family:
+    system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif,
+    'Apple Color Emoji', 'Segoe UI Emoji';
+}
